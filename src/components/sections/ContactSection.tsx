@@ -58,12 +58,19 @@ export default function ContactSection() {
               <p className="text-[#8484a0] text-xs mb-4">Production systems I have designed and delivered end to end.</p>
               <div className="space-y-2">
                 {[
-                  "LLM agents and RAG systems",
-                  "Computer vision and medical imaging",
-                  "MLOps and LLMOps pipelines",
-                  "Predictive analytics and forecasting",
-                  "Multi-cloud AI infrastructure",
-                  "NLP and text classification",
+                  "Multiagent systems: A2A, MCP, agentic memory, Strands Agents, HITL supervision",
+                  "Agent orchestration: reasoning loops, self reflection, planning and dynamic tool routing",
+                  "Fully automated agentic pipelines with human oversight gates and audit trails",
+                  "Enterprise system integration: Graph API, webhooks, CRM and event driven agents",
+                  "LLM fine tuning: LoRA, PEFT, instruction tuning, RLHF and DPO",
+                  "Agentic RAG with S3 Vectors, structured retrieval and grounded generation",
+                  "Full stack AI platform delivery: FastAPI, TypeScript, React, Graph API",
+                  "Snowflake Cortex, dbt, geospatial ML and data platform engineering",
+                  "Multimodal AI: video, image, audio and document processing pipelines",
+                  "Real time computer vision and medical imaging",
+                  "Numerical optimisation, signal processing and physics informed ML",
+                  "Predictive analytics, financial risk modelling and predictive maintenance",
+                  "MLOps and LLMOps: CI/CD, multicloud IaC, observability and model eval",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-2 text-sm text-[#8888aa]">
                     <span className="text-[#7c6fcd] mt-0.5 shrink-0">›</span>
@@ -74,7 +81,7 @@ export default function ContactSection() {
             </div>
           </div>
 
-          {/* Right — form */}
+          {/* Right: form */}
           <div className="bg-[#0d0d16] border border-[#1e1e2e] rounded-xl p-8">
             {state.succeeded ? (
               <div className="flex flex-col items-center justify-center py-12 text-center">

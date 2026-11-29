@@ -38,11 +38,13 @@ const ogSvg = `
   </defs>
   <rect width="1200" height="630" fill="#0a0a0f"/>
   <rect width="1200" height="630" fill="url(#g)"/>
-  <text x="80" y="150" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#7c6fcd" letter-spacing="4">VERTEXMIND AI</text>
-  <text x="80" y="290" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">From raw data to</text>
-  <text x="80" y="380" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="76" font-weight="800" fill="#7c6fcd">decisions that matter</text>
-  <text x="80" y="490" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" fill="#a0a0c0">AI consulting · LLM agents · RAG · Computer vision · MLOps</text>
-  <text x="80" y="560" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" fill="#8888aa">vertexmindai.com.au · Australia</text>
+  <circle cx="80" cy="88" r="6" fill="#7c6fcd"/>
+  <text x="100" y="93" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#7c6fcd" letter-spacing="2">AI/ML ENGINEER, AUSTRALIA</text>
+  <text x="80" y="210" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="80" font-weight="800" fill="#ffffff">Building AI that</text>
+  <text x="80" y="305" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="80" font-weight="800" fill="#7c6fcd">actually ships</text>
+  <text x="80" y="380" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" fill="#8888aa">10+ years building production systems across healthcare, energy,</text>
+  <text x="80" y="410" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" fill="#8888aa">mining, sports analytics, and digital transformation.</text>
+  <text x="1120" y="582" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#333355" text-anchor="end">vertexmindai.com.au</text>
 </svg>`;
 await sharp(Buffer.from(ogSvg)).png().toFile("public/og.png");
 

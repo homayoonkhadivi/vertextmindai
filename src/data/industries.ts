@@ -13,7 +13,7 @@ export const industries: Industry[] = [
     narrative: [
       {
         title: "The problem worth solving",
-        body: "Radiologists work under enormous time pressure. Pathologists review slides manually. Clinicians make life-and-death decisions with incomplete pictures, not because they lack skill, but because the volume of data has outpaced what any human team can process. Early detection saves the most lives. It also depends on catching signals that are easy to miss when you are reviewing your fiftieth scan of the day.",
+        body: "Radiologists work under enormous time pressure. Pathologists review slides manually. Clinicians make life and death decisions with incomplete pictures, not because they lack skill, but because the volume of data has outpaced what any human team can process. Early detection saves the most lives. It also depends on catching signals that are easy to miss when you are reviewing your fiftieth scan of the day.",
       },
       {
         title: "What I believe",
@@ -32,9 +32,9 @@ export const industries: Industry[] = [
       {
         title: "The radiologist reviewing scan number 80",
         hook: "Your team is talented. They are just completely overwhelmed.",
-        problem: "A radiologist at a busy hospital reviews 60 to 100 scans a day. By scan 80, fatigue is real, and the subtle early-stage finding is the easiest to miss. It is not a skills problem. It is a volume problem. And the patient on that scan deserves the same attention as the first one of the morning.",
+        problem: "A radiologist at a busy hospital reviews 60 to 100 scans a day. By scan 80, fatigue is real, and the subtle early stage finding is the easiest to miss. It is not a skills problem. It is a volume problem. And the patient on that scan deserves the same attention as the first one of the morning.",
         idea: "What if every scan got a second set of eyes that never gets tired? An AI model that runs alongside the radiologist, not to replace them, but to flag anything worth a second look. It does not make the call. It just makes sure nothing slips through.",
-        vision: "A clinic where early-stage detection rates climb not because you hired more staff, but because every clinician is working at their best, supported by a system that handles the volume so they can focus on the judgement.",
+        vision: "A clinic where early stage detection rates climb not because you hired more staff, but because every clinician is working at their best, supported by a system that handles the volume so they can focus on the judgement.",
         outcome: "Deployed CNN models achieving diagnostic accuracy recognised at Gold Medal level on Kaggle. 70% improvement in patient outcome metrics in trial environments.",
       },
       {
@@ -48,10 +48,10 @@ export const industries: Industry[] = [
       {
         title: "The scan that looked fine until it did not",
         hook: "The finding was there. It was just easy to miss at that point.",
-        problem: "A patient presents with a scan that is reviewed and cleared. Six months later, a follow-up reveals a growth that, in hindsight, was visible in the original scan as a faint early-stage marker. The radiologist who read it was not careless. They were reviewing 70 scans that day and the finding was subtle. This is not a rare edge case. It is a systematic problem caused by volume.",
+        problem: "A patient presents with a scan that is reviewed and cleared. Six months later, a follow-up reveals a growth that, in hindsight, was visible in the original scan as a faint early stage marker. The radiologist who read it was not careless. They were reviewing 70 scans that day and the finding was subtle. This is not a rare edge case. It is a systematic problem caused by volume.",
         idea: "I build screening models that integrate into existing imaging workflows, running automatically on every scan and surfacing cases that warrant priority review. No disruption to the clinical process. Just a system that makes sure nothing waits when it should not.",
         vision: "A radiology department where every scan that needs a second look gets one, automatically, before it is filed.",
-        outcome: "Early-stage detection accuracy improvements demonstrated in clinical trial settings. Zero workflow disruption.",
+        outcome: "Early stage detection accuracy improvements demonstrated in clinical trial settings. Zero workflow disruption.",
       },
     ],
     caseStudies: [
@@ -84,7 +84,7 @@ export const industries: Industry[] = [
     narrative: [
       {
         title: "The scale of the challenge",
-        body: "Energy operations span remote sites, complex infrastructure, and teams that move fast under pressure. Inspections happen constantly. Reports pile up. Engineers spend hours searching through technical documentation and specs for answers they need in minutes. Safety-critical decisions get made on incomplete information, not because people are careless, but because the sheer volume of data has made complete analysis impossible.",
+        body: "Energy operations span remote sites, complex infrastructure, and teams that move fast under pressure. Inspections happen constantly. Reports pile up. Engineers spend hours searching through technical documentation and specs for answers they need in minutes. Safety critical decisions get made on incomplete information, not because people are careless, but because the sheer volume of data has made complete analysis impossible.",
       },
       {
         title: "My approach",
@@ -92,11 +92,11 @@ export const industries: Industry[] = [
       },
       {
         title: "Intelligence at the edge",
-        body: "I have built computer vision and sensor analytics systems for industrial environments, applying zero-shot and few-shot learning techniques where annotated training data is limited. The goal is reliable detection and automated reporting without the multi-month labelling cycle that most computer vision projects require before they deliver value.",
+        body: "I have built computer vision and sensor analytics systems for industrial environments, applying zero-shot and few-shot learning techniques where annotated training data is limited. The goal is reliable detection and automated reporting without the months long labelling cycle that most computer vision projects require before they deliver value.",
       },
       {
         title: "The enterprise AI platform",
-        body: "Beyond inspection, I have delivered end-to-end enterprise AI platforms that bring together multi-agent workflows, natural language querying of operational data, and seamless integration with Microsoft Teams, SharePoint, and Outlook.",
+        body: "Beyond inspection, I have delivered end-to-end enterprise AI platforms that bring together multiagent workflows, natural language querying of operational data, and seamless integration with Microsoft Teams, SharePoint, and Outlook.",
       },
     ],
     useCases: [
@@ -104,17 +104,17 @@ export const industries: Industry[] = [
         title: "The inspection no one has time to analyse",
         hook: "You are generating hours of footage every day. Almost none of it gets properly reviewed.",
         problem: "An industrial facility generates continuous video and sensor data across dozens of inspection points. The footage gets stored. Sometimes it gets reviewed when there is time, which is rarely. Anomalies that should trigger action sit in a hard drive instead. And the first sign something was wrong is often the incident itself.",
-        idea: "I build real-time video intelligence that watches the footage for you, not by training a model on thousands of labelled examples, but using zero-shot approaches that can identify what is wrong without needing to have seen it before. Structured reports generated automatically. Alerts sent immediately.",
+        idea: "I build real time video intelligence that watches the footage for you, not by training a model on thousands of labelled examples, but using zero-shot approaches that can identify what is wrong without needing to have seen it before. Structured reports generated automatically. Alerts sent immediately.",
         vision: "Operations where nothing goes unseen. Where the 3am anomaly on camera 14 gets flagged before it becomes a shutdown event.",
         outcome: "High detection accuracy. Zero labelled training data required. Production deployment.",
       },
       {
         title: "The engineer who spent 4 hours on a document search",
-        hook: "The answer to your question exists somewhere in your systems. Finding it should not be a half-day job.",
+        hook: "The answer to your question exists somewhere in your systems. Finding it should not take half a day.",
         problem: "A field engineer needs to cross-reference operational data from three different sites, find a specific reading from a 2019 inspection report, and check the engineering spec for a component replaced last year. Each document lives in a different system, formatted differently, some of them scanned PDFs. Four hours later, they have an answer. That is not unusual. That is Tuesday.",
         idea: "I designed a document intelligence platform that ingests every technical document, every report, every spec and makes it queryable. Ask a question in plain language and get a precise, grounded answer with the source cited, in seconds. Not a search engine. A reasoning system.",
         vision: "Engineering teams that spend their time on engineering, not information retrieval. Institutional knowledge that does not retire when a senior person does.",
-        outcome: "Hours saved per query. Figure-level accuracy on technical documents. Deployed with S3 Vectors and AWS Bedrock Strands Agents.",
+        outcome: "Hours saved per query. Figure level accuracy on technical documents. Deployed with S3 Vectors and AWS Bedrock Strands Agents.",
       },
       {
         title: "The AI platform that never connected to anything",
@@ -122,7 +122,7 @@ export const industries: Industry[] = [
         problem: "A large energy company built an AI assistant. It was technically sound. But engineers used Teams. Operational data lived in an enterprise data platform. Reports needed to go into SharePoint. The AI answered questions in a chat window that nobody opened because it was not where work happened. Adoption was near zero.",
         idea: "I build platforms where the AI lives inside the tools your teams already use, surfacing in Teams conversations, pulling data from enterprise systems, pushing outputs to SharePoint. The intelligence comes to the workflow, not the other way around.",
         vision: "An organisation where AI assistance is invisible infrastructure, always available, always in context, never requiring a context switch.",
-        outcome: "Production multi-agent platform serving cross-functional enterprise teams at a large enterprise.",
+        outcome: "Production multiagent platform serving cross-functional enterprise teams at a large enterprise.",
       },
     ],
     caseStudies: [
@@ -137,15 +137,15 @@ export const industries: Industry[] = [
         title: "Agentic Technical Document Assistant",
         description:
           "I replaced hours of manual document searching with a production agentic RAG system built on S3 Vectors and AWS Bedrock Strands Agents, enabling natural language querying of large technical document libraries.",
-        outcome: "Hours saved per query. Figure-level accuracy.",
+        outcome: "Hours saved per query. Figure level accuracy.",
         tags: ["Agentic RAG", "S3 Vectors", "AWS Bedrock", "Strands Agents"],
       },
       {
-        title: "Enterprise Multi-Agent Platform",
+        title: "Enterprise Multiagent Platform",
         description:
-          "End-to-end delivery of a production platform integrating multi-agent AI, Microsoft Graph API, Snowflake Cortex, and automated document generation.",
+          "End-to-end delivery of a production platform integrating multiagent AI, Microsoft Graph API, Snowflake Cortex, and automated document generation.",
         outcome: "Production platform serving multiple business units at a large enterprise.",
-        tags: ["Multi-Agent", "FastAPI", "Snowflake Cortex", "Microsoft Graph"],
+        tags: ["Multiagent", "FastAPI", "Snowflake Cortex", "Microsoft Graph"],
       },
     ],
   },
@@ -169,7 +169,7 @@ export const industries: Industry[] = [
       },
       {
         title: "Beyond the machine",
-        body: "The same data-driven discipline that predicts equipment failure can be applied across the mine. I have built financial risk models that reduced credit loss exposure and commodity price prediction models that gave commercial teams a quantitative edge.",
+        body: "The same data driven discipline that predicts equipment failure can be applied across the mine. I have built financial risk models that reduced credit loss exposure and commodity price prediction models that gave commercial teams a quantitative edge.",
       },
       {
         title: "The vision for the future",
@@ -198,7 +198,7 @@ export const industries: Industry[] = [
       {
         title: "Predictive Maintenance at Copper Mine",
         description:
-          "Predictive maintenance models for heavy equipment at Sarcheshmeh Copper Mine, processing real-time sensor streams to forecast component failure windows.",
+          "Predictive maintenance models for heavy equipment at Sarcheshmeh Copper Mine, processing real time sensor streams to forecast component failure windows.",
         outcome: "20% reduction in operational downtime. $1M in annual savings.",
         tags: ["Predictive Maintenance", "Time Series", "Sensor Data", "Python"],
       },
@@ -245,12 +245,12 @@ export const industries: Industry[] = [
         problem: "An elite swimmer is a tenth of a second off their personal best in every race. They are training harder than ever. The coach watches every session and nothing obvious stands out. What nobody has measured is that their underwater kick phase after the turn is 12% less efficient than their nearest rival. That is a biomechanical detail that is completely invisible to the naked eye at poolside speed.",
         idea: "I use computer vision and pose estimation to track every joint and every movement at every moment of every lap, from a single poolside camera. The coach gets a report after every session showing exactly where the time is being lost and what the technique data looks like compared to the athlete's own best performances.",
         vision: "Coaches who know exactly what to fix, not just what to watch. Athletes who improve faster because feedback is precise, not intuitive.",
-        outcome: "Multi-athlete simultaneous tracking from single high-angle camera. Individual session reports generated automatically.",
+        outcome: "Simultaneous tracking of multiple athletes from a single high-angle camera. Individual session reports generated automatically.",
       },
       {
         title: "The injury that happened two weeks before trials",
         hook: "The worst injuries are the ones you saw coming but did not have the data to act on.",
-        problem: "An elite athlete pushes hard in the build-up to a major competition. Their training load has been high. They feel fine, or at least they say they do. Two weeks before trials, they pull up with a soft tissue injury that ends their campaign. Looking back at the data, the warning signs were there in the load metrics for the previous three weeks.",
+        problem: "An elite athlete pushes hard in the buildup to a major competition. Their training load has been high. They feel fine, or at least they say they do. Two weeks before trials, they pull up with a soft tissue injury that ends their campaign. Looking back at the data, the warning signs were there in the load metrics for the previous three weeks.",
         idea: "I build load monitoring and injury risk models that sit on top of training data, wearable metrics, and historical injury patterns to identify when an athlete is heading into a risk zone. Not to stop them training. To flag the moment when recovery is as important as the next session.",
         vision: "Squads where the peak always coincides with the competition, not the week before.",
         outcome: "Early warning system for injury risk. Reduced reactive management across training squads.",
@@ -305,7 +305,7 @@ export const industries: Industry[] = [
         title: "The AI project that never shipped",
         hook: "It worked perfectly in the notebook. It has been in review for seven months.",
         problem: "A data science team built a model that genuinely improves a key business metric. It is accurate, well documented, and ready to test. Nine months later it is still not in production. The bottleneck is not the model. It is everything around it: infrastructure, sign-off processes, integration work, monitoring, and the question of who owns it once it is live.",
-        idea: "I build for production from day one, not as an afterthought. That means MLOps pipelines, monitoring, retraining triggers, proper data contracts, and infrastructure that a non-data-scientist can operate. The goal is a system that works next year without ongoing hand-holding.",
+        idea: "I build for production from day one, not as an afterthought. That means MLOps pipelines, monitoring, retraining triggers, proper data contracts, and infrastructure that any engineer can operate. The goal is a system that works next year without ongoing handholding.",
         vision: "AI projects that ship, run reliably, and get better over time. Not impressive demos that become expensive abandoned infrastructure.",
         outcome: "Production MLOps pipelines deployed. Model deployment time cut by 80%. Drift detection automated.",
       },
@@ -329,7 +329,7 @@ export const industries: Industry[] = [
       {
         title: "End-to-End MLOps Pipeline",
         description:
-          "Full MLOps pipeline replacing a manual, error-prone process with automated monitoring, retraining, and deployment.",
+          "Full MLOps pipeline replacing a manual, error prone process with automated monitoring, retraining, and deployment.",
         outcome: "Model drift detected automatically. Deployment time cut by 80%.",
         tags: ["MLOps", "SageMaker", "CI/CD", "Model Monitoring"],
       },
