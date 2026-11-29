@@ -11,6 +11,7 @@ const chips = [
   "A2A & MCP",
   "Multimodal AI",
   "Full Stack Platform",
+  "Mathematical Optimisation",
 ];
 
 // Nodes placed over the neural network nodes visible in the image
