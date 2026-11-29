@@ -1,7 +1,6 @@
-# VertexMind AI — vertexmindai.com.au
+# VertexMind AI | vertexmindai.com.au
 
-Marketing site for **VertexMind AI**, Homayoon Khadivi's personal AI/ML engineering
-portfolio. Static Next.js site on GitHub Pages, with live ML demos hosted on
+Personal AI/ML engineering portfolio for Homayoon Khadivi. Static Next.js site on GitHub Pages, with live ML demos hosted on
 Streamlit Community Cloud.
 
 ## Stack
