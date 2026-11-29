@@ -58,12 +58,16 @@ export default function ContactSection() {
               <p className="text-[#8484a0] text-xs mb-4">Production systems I have designed and delivered end to end.</p>
               <div className="space-y-2">
                 {[
-                  "LLM agents and RAG systems",
-                  "Computer vision and medical imaging",
-                  "MLOps and LLMOps pipelines",
-                  "Predictive analytics and forecasting",
-                  "Multi-cloud AI infrastructure",
-                  "NLP and text classification",
+                  "Multiagent systems: A2A, MCP, Strands Agents, HITL workflows",
+                  "Agentic RAG with S3 Vectors, tool orchestration and reasoning pipelines",
+                  "Multimodal AI: video, image, audio and document pipelines",
+                  "Full stack AI platform delivery: FastAPI, TypeScript, React, Graph API",
+                  "Snowflake Cortex, dbt, geospatial ML and data platform engineering",
+                  "Real time computer vision and medical imaging",
+                  "MLOps and LLMOps: CI/CD, observability, prompt versioning, model eval",
+                  "Predictive analytics, financial risk modelling and predictive maintenance",
+                  "Multicloud infrastructure: AWS, Azure, GCP, IaC, containerised services",
+                  "NLP, sentiment analysis and text classification at scale",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-2 text-sm text-[#8888aa]">
                     <span className="text-[#7c6fcd] mt-0.5 shrink-0">›</span>

@@ -3,12 +3,14 @@
 import BookCallButton from "@/components/ui/BookCallButton";
 
 const chips = [
-  "LLM Agents",
+  "Multiagent AI",
+  "Snowflake Cortex",
   "Computer Vision",
-  "Predictive Analytics",
-  "RAG Systems",
+  "Agentic RAG",
   "MLOps & LLMOps",
-  "NLP & Sentiment",
+  "A2A & MCP",
+  "Multimodal AI",
+  "Full Stack Platform",
 ];
 
 // Nodes placed over the neural network nodes visible in the image
@@ -80,7 +82,7 @@ export default function Hero() {
               10+ years turning complex data problems into production AI systems.
             </p>
             <p className="text-[#8a8aa8] text-base max-w-xl mx-auto lg:mx-0 mb-10 leading-relaxed">
-              From cancer detection models and real-time computer vision to multi-agent
+              From cancer detection models and real time computer vision to multiagent
               platforms and LLM pipelines, built for scale and recognised for impact.
             </p>
 
