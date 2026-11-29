@@ -1,7 +1,7 @@
 # VertexMind AI — vertexmindai.com.au
 
-Marketing site for **VertexMind AI**, an Australian AI consultancy founded by Homayoon Khadivi
-(Senior AI Engineer). Static Next.js site on GitHub Pages, with live ML demos hosted on
+Marketing site for **VertexMind AI**, Homayoon Khadivi's personal AI/ML engineering
+portfolio. Static Next.js site on GitHub Pages, with live ML demos hosted on
 Streamlit Community Cloud.
 
 ## Stack
