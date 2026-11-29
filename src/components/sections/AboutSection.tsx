@@ -29,10 +29,10 @@ export default function AboutSection() {
             <p className="text-[#777799] leading-relaxed mb-5">
               At a large enterprise, I led end-to-end delivery of production AI platforms
               serving cross-functional teams across engineering, legal, compliance, and
-              operations, including multimodal pipelines at 95% accuracy, agentic RAG systems,
-              and real-time inspection AI with 92% detection accuracy using zero labelled data.
+              operations, including multimodal document intelligence pipelines, agentic RAG
+              systems, and computer vision systems for industrial operations.
               I drove architectural decisions, mentored engineers, shaped AI adoption strategy,
-              and presented directly to General Managers and AI leads.
+              and presented to senior leadership.
             </p>
             <p className="text-[#777799] leading-relaxed">
               Before that: geospatial ML for property analytics, predictive maintenance

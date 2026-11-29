@@ -88,11 +88,11 @@ export const industries: Industry[] = [
       },
       {
         title: "My approach",
-        body: "I build AI systems that work without needing labelled training data, because in complex industrial environments you rarely have perfectly annotated datasets. These systems see, read, and reason, processing video, images, audio, and large technical documents to surface what matters without requiring months of data preparation before a single insight is produced.",
+        body: "I build AI systems that work without needing large volumes of labelled training data, because in complex industrial environments perfectly annotated datasets are rarely available. These systems see, read, and reason, processing video, images, and large technical documents to surface what matters without requiring months of data preparation before a single insight is produced.",
       },
       {
-        title: "Real-time intelligence at the edge",
-        body: "I have architected semi-real-time video and image processing systems on AWS that perform automated inspection and generate structured reports with no labelled training data. These systems run at the edge, close to the source, and scale across multiple sites without manual intervention.",
+        title: "Intelligence at the edge",
+        body: "I have built computer vision and sensor analytics systems for industrial environments, applying zero-shot and few-shot learning techniques where annotated training data is limited. The goal is reliable detection and automated reporting without the multi-month labelling cycle that most computer vision projects require before they deliver value.",
       },
       {
         title: "The enterprise AI platform",
@@ -106,7 +106,7 @@ export const industries: Industry[] = [
         problem: "An industrial facility generates continuous video and sensor data across dozens of inspection points. The footage gets stored. Sometimes it gets reviewed when there is time, which is rarely. Anomalies that should trigger action sit in a hard drive instead. And the first sign something was wrong is often the incident itself.",
         idea: "I build real-time video intelligence that watches the footage for you, not by training a model on thousands of labelled examples, but using zero-shot approaches that can identify what is wrong without needing to have seen it before. Structured reports generated automatically. Alerts sent immediately.",
         vision: "Operations where nothing goes unseen. Where the 3am anomaly on camera 14 gets flagged before it becomes a shutdown event.",
-        outcome: "92% detection accuracy. Zero labelled training data. Production deployment at a large enterprise.",
+        outcome: "High detection accuracy. Zero labelled training data required. Production deployment.",
       },
       {
         title: "The engineer who spent 4 hours on a document search",
@@ -127,11 +127,11 @@ export const industries: Industry[] = [
     ],
     caseStudies: [
       {
-        title: "Real-Time Multimodal Inspection Intelligence",
+        title: "Industrial Inspection Intelligence",
         description:
-          "I architected a semi-real-time video, image, and audio processing system on AWS. The system performs automated detection and generates structured reports with no labelled training data.",
-        outcome: "92% detection accuracy. Zero labelled data. Production deployment.",
-        tags: ["Computer Vision", "Kinesis Video Streams", "ECS", "Zero-Shot"],
+          "Computer vision system for automated industrial inspection, applying zero-shot learning to perform detection and generate structured reports without labelled training data.",
+        outcome: "High detection accuracy. Zero labelled data required. Production deployment.",
+        tags: ["Computer Vision", "Zero-Shot Learning", "AWS", "Industrial AI"],
       },
       {
         title: "Agentic Technical Document Assistant",
