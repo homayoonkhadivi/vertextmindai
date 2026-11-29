@@ -58,18 +58,19 @@ export default function ContactSection() {
               <p className="text-[#8484a0] text-xs mb-4">Production systems I have designed and delivered end to end.</p>
               <div className="space-y-2">
                 {[
-                  "Multiagent systems: A2A, MCP, agentic memory, Strands Agents, HITL",
-                  "Advanced agent patterns: reasoning loops, reflection, planning and dynamic tool routing",
+                  "Multiagent systems: A2A, MCP, agentic memory, Strands Agents, HITL supervision",
+                  "Agent orchestration: reasoning loops, self reflection, planning and dynamic tool routing",
+                  "Fully automated agentic pipelines with human oversight gates and audit trails",
+                  "Enterprise system integration: Graph API, webhooks, CRM and event driven agents",
+                  "LLM fine tuning: LoRA, PEFT, instruction tuning, RLHF and DPO",
                   "Agentic RAG with S3 Vectors, structured retrieval and grounded generation",
-                  "Multimodal AI: video, image, audio and document processing pipelines",
                   "Full stack AI platform delivery: FastAPI, TypeScript, React, Graph API",
                   "Snowflake Cortex, dbt, geospatial ML and data platform engineering",
+                  "Multimodal AI: video, image, audio and document processing pipelines",
                   "Real time computer vision and medical imaging",
-                  "MLOps and LLMOps: CI/CD, observability, prompt versioning, model eval",
-                  "Mathematical optimisation, Bayesian inference and probabilistic modelling",
+                  "Numerical optimisation, signal processing and physics informed ML",
                   "Predictive analytics, financial risk modelling and predictive maintenance",
-                  "Multicloud infrastructure: AWS, Azure, GCP, IaC, containerised services",
-                  "Statistics, causal reasoning and large scale text classification",
+                  "MLOps and LLMOps: CI/CD, multicloud IaC, observability and model eval",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-2 text-sm text-[#8888aa]">
                     <span className="text-[#7c6fcd] mt-0.5 shrink-0">›</span>
