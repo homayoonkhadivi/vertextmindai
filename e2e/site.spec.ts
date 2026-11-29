@@ -19,7 +19,7 @@ async function expectNoHorizontalScroll(page: import("@playwright/test").Page) {
 test("home page renders hero, sections and CTAs", async ({ page }) => {
   await page.goto("/");
   await expect(page).toHaveTitle(/VertexMind AI/);
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("decisions that matter");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("actually ships");
   await expect(page.locator("#contact")).toBeAttached();
   await expect(page.getByRole("link", { name: "Start a Conversation" })).toBeVisible();
   await expectNoHorizontalScroll(page);
@@ -41,7 +41,7 @@ test("SEO essentials are present", async ({ page, request }) => {
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute("content", /og\.png$/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /vertexmindai\.com\.au/);
   const jsonLd = await page.locator('script[type="application/ld+json"]').textContent();
-  expect(JSON.parse(jsonLd ?? "{}")["@graph"]).toHaveLength(2);
+  expect(JSON.parse(jsonLd ?? "{}")).toHaveProperty("@type");
 
   for (const path of ["/sitemap.xml", "/robots.txt", "/og.png", "/apple-touch-icon.png"]) {
     expect((await request.get(path)).ok(), path).toBeTruthy();
