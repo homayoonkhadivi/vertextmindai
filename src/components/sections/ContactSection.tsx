@@ -81,7 +81,7 @@ export default function ContactSection() {
             </div>
           </div>
 
-          {/* Right — form */}
+          {/* Right: form */}
           <div className="bg-[#0d0d16] border border-[#1e1e2e] rounded-xl p-8">
             {state.succeeded ? (
               <div className="flex flex-col items-center justify-center py-12 text-center">

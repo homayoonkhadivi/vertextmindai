@@ -60,7 +60,7 @@ export default async function IndustryPage({
             href="/#services"
             className="text-[#7c6fcd] text-xs font-semibold tracking-widest uppercase mb-6 inline-block hover:underline"
           >
-            ← Back to Services
+            ← Back to My Work
           </Link>
           <p className="text-[#7c6fcd] text-xs font-semibold tracking-widest uppercase mb-4">
             {industry.name}

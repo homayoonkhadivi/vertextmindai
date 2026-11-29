@@ -141,7 +141,7 @@ export default function Hero() {
                 style={{ background: "rgba(60,40,120,0.18)" }}
               />
 
-              {/* Scan sweep — a diagonal light that travels across */}
+              {/* Scan sweep: diagonal light that travels across */}
               <div
                 className="absolute inset-0 pointer-events-none"
                 style={{
