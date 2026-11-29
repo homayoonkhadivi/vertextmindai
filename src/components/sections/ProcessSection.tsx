@@ -5,23 +5,23 @@ import { useState } from "react";
 const phases = [
   {
     number: "01",
-    title: "Discovery",
-    description: "We understand your problem, map your data, and find where AI moves the needle fastest.",
+    title: "Define the problem",
+    description: "Understand what the data can actually answer and where the real signal is.",
   },
   {
     number: "02",
-    title: "Prototype",
-    description: "We build a scoped proof of concept so you see real results in weeks, not quarters.",
+    title: "Build and test",
+    description: "Start narrow. Get something working, evaluate it honestly, and iterate fast.",
   },
   {
     number: "03",
-    title: "Production",
-    description: "Full build: data pipelines, models, APIs, cloud infrastructure, and everything in between.",
+    title: "Ship to production",
+    description: "Data pipelines, models, APIs, cloud infrastructure. Built to run, not just to demo.",
   },
   {
     number: "04",
-    title: "Operate",
-    description: "Monitoring, retraining, and handover. Your team owns it. No dependency on us.",
+    title: "Keep it working",
+    description: "Monitoring, drift detection, and retraining. A system that degrades quietly is not a system.",
   },
 ];
 
@@ -72,13 +72,13 @@ export default function ProcessSection() {
         <div>
           <div className="text-center mb-12">
             <p className="text-[#7c6fcd] text-xs font-semibold tracking-widest uppercase mb-3">
-              How We Work
+              My Approach
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              From first conversation to production
+              How I build things
             </h2>
             <p className="text-[#8888aa] max-w-lg mx-auto leading-relaxed">
-              A structured engagement that moves fast, de-risks early, and leaves you with systems your team can own.
+              The same process across every project: understand the problem properly, build something real, ship it, and make sure it keeps working.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
