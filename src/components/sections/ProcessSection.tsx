@@ -40,7 +40,7 @@ const tracks = [
     border: "border-[#7c6fcd]/20",
     bg: "bg-[#7c6fcd]/5",
     dot: "bg-[#7c6fcd]",
-    tools: ["AWS Bedrock", "Strands Agents", "RAG Pipelines", "Vector Stores", "Prompt Versioning", "LangChain", "Guardrails", "Eval Frameworks"],
+    tools: ["AWS Bedrock", "Strands Agents", "A2A", "MCP", "RAG Pipelines", "LoRA Fine Tuning", "Guardrails", "Eval Frameworks"],
   },
   {
     label: "DevOps",
@@ -54,11 +54,13 @@ const tracks = [
 
 const stack = [
   { category: "Cloud", items: ["AWS Bedrock", "SageMaker", "ECS", "Lambda", "S3", "CloudWatch"] },
-  { category: "Agents", items: ["Strands Agents", "LangChain", "RAG", "Multiagent", "Tool Use", "HITL"] },
-  { category: "Models", items: ["Claude 3", "Llama 3", "Mistral", "CNN", "XGBoost", "Transformers"] },
-  { category: "Data", items: ["Snowflake", "Airflow", "Spark", "Pandas", "DVC", "Feature Store"] },
+  { category: "Agents", items: ["A2A", "MCP", "Strands Agents", "Agentic Memory", "HITL", "Tool Routing"] },
+  { category: "LLM", items: ["LoRA", "PEFT", "RLHF", "DPO", "Instruction Tuning", "Eval Frameworks"] },
+  { category: "Data", items: ["Snowflake Cortex", "dbt", "Airflow", "Spark", "Pandas", "Feature Store"] },
   { category: "Infra", items: ["Terraform", "Docker", "GitHub Actions", "CDK", "FastAPI", "PostgreSQL"] },
   { category: "Vision", items: ["OpenCV", "YOLO", "Kinesis Video", "Pose Estimation", "DICOM", "PIL"] },
+  { category: "Models", items: ["Claude", "Llama 3", "Mistral", "CNN", "XGBoost", "Transformers"] },
+  { category: "Math", items: ["Numerical Optimisation", "Signal Processing", "Physics Informed ML", "Probabilistic Modelling", "Time Series", "Geospatial ML"] },
 ];
 
 export default function ProcessSection() {

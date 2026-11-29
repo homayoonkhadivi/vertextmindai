@@ -4,6 +4,7 @@ import Hero from "@/components/sections/Hero";
 import IndustriesOverview from "@/components/sections/IndustriesOverview";
 import StatsSection from "@/components/sections/StatsSection";
 import ProcessSection from "@/components/sections/ProcessSection";
+import LeadershipSection from "@/components/sections/LeadershipSection";
 import ProjectsSection from "@/components/sections/ProjectsSection";
 import AboutSection from "@/components/sections/AboutSection";
 import ContactSection from "@/components/sections/ContactSection";
@@ -18,6 +19,7 @@ export default function Home() {
         <IndustriesOverview />
         <ProjectsSection />
         <ProcessSection />
+        <LeadershipSection />
         <AboutSection />
         <ContactSection />
       </main>
