@@ -57,13 +57,13 @@ export default function IndustriesOverview() {
 
           <div className="rounded-xl border border-dashed border-[#2a2a3a] p-6 flex flex-col justify-center items-center text-center h-64">
             <p className="text-[#7a7a96] text-sm leading-relaxed mb-4">
-              Don&apos;t see your industry? I work across any data-rich domain.
+              The same approaches apply to any data-rich domain.
             </p>
             <a
-              href="#contact"
+              href="#about"
               className="text-[#7c6fcd] text-xs font-medium hover:underline"
             >
-              Let&apos;s talk →
+              More about me →
             </a>
           </div>
         </div>

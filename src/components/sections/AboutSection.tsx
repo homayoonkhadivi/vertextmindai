@@ -28,11 +28,11 @@ export default function AboutSection() {
             </p>
             <p className="text-[#777799] leading-relaxed mb-5">
               At a large enterprise, I led end-to-end delivery of production AI platforms
-              serving engineering, legal, HSE, and subsurface teams, including multimodal
-              pipelines at 95% accuracy, agentic RAG systems, and real-time inspection AI
-              with 92% detection accuracy using zero labelled data. I drove architectural
-              decisions, mentored engineers, shaped AI adoption strategy, and presented
-              directly to General Managers and AI leads.
+              serving cross-functional teams across engineering, legal, compliance, and
+              operations, including multimodal pipelines at 95% accuracy, agentic RAG systems,
+              and real-time inspection AI with 92% detection accuracy using zero labelled data.
+              I drove architectural decisions, mentored engineers, shaped AI adoption strategy,
+              and presented directly to General Managers and AI leads.
             </p>
             <p className="text-[#777799] leading-relaxed">
               Before that: geospatial ML for property analytics, predictive maintenance
@@ -101,7 +101,7 @@ export default function AboutSection() {
                 Master of Computer & Data Science
               </p>
               <p className="text-[#8a8aa8] text-xs">
-                Bachelor of Mining Engineering — AmirKabir University of Technology
+                Bachelor of Mining Engineering, AmirKabir University of Technology
               </p>
             </div>
           </div>

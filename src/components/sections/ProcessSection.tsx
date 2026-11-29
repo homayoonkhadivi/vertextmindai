@@ -5,23 +5,23 @@ import { useState } from "react";
 const phases = [
   {
     number: "01",
-    title: "Discovery",
-    description: "Understand the problem, map the data, and find where AI moves the needle fastest.",
+    title: "Define the problem",
+    description: "Understand what the data can actually answer and where the real signal is.",
   },
   {
     number: "02",
-    title: "Prototype",
-    description: "Build a scoped proof of concept so stakeholders see real results in weeks, not quarters.",
+    title: "Build and test",
+    description: "Start narrow. Get something working, evaluate it honestly, and iterate fast.",
   },
   {
     number: "03",
-    title: "Production",
-    description: "Full build: data pipelines, models, APIs, cloud infrastructure, and everything in between.",
+    title: "Ship to production",
+    description: "Data pipelines, models, APIs, cloud infrastructure. Built to run, not just to demo.",
   },
   {
     number: "04",
-    title: "Operate",
-    description: "Monitoring, retraining, and handover. The team owns it. No dependency.",
+    title: "Keep it working",
+    description: "Monitoring, drift detection, and retraining. A system that degrades quietly is not a system.",
   },
 ];
 
@@ -75,10 +75,10 @@ export default function ProcessSection() {
               My Approach
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              From idea to production
+              How I build things
             </h2>
             <p className="text-[#8888aa] max-w-lg mx-auto leading-relaxed">
-              A structured approach that moves fast, de-risks early, and delivers systems your team can own.
+              The same process across every project: understand the problem properly, build something real, ship it, and make sure it keeps working.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">

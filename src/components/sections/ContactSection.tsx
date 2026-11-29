@@ -21,7 +21,7 @@ export default function ContactSection() {
               Get in touch
             </h2>
             <p className="text-[#777799] leading-relaxed mb-8">
-              Whether you have a project in mind, want to collaborate, or just want to connect, feel free to reach out.
+              Want to discuss AI ideas, collaborate on something interesting, or just connect? Feel free to reach out.
             </p>
 
             <div className="space-y-4">
@@ -105,19 +105,19 @@ export default function ContactSection() {
                     name="email"
                     type="email"
                     required
-                    placeholder="jane@company.com"
+                    placeholder="your@email.com"
                     className="w-full bg-[#0a0a0f] border border-[#1e1e2e] focus:border-[#7c6fcd66] text-white text-sm px-4 py-3 rounded-lg outline-none transition-colors placeholder:text-[#333355]"
                   />
                   <ValidationError field="email" errors={state.errors} className="text-red-400 text-xs mt-1" />
                 </div>
 
                 <div>
-                  <label className="block text-xs text-[#8484a0] mb-1.5">What are you working on?</label>
+                  <label className="block text-xs text-[#8484a0] mb-1.5">Message</label>
                   <textarea
                     name="message"
                     required
                     rows={5}
-                    placeholder="Tell me about your project, the problem you're trying to solve, or just say hello..."
+                    placeholder="Say hello, ask a question, or talk about an idea..."
                     className="w-full bg-[#0a0a0f] border border-[#1e1e2e] focus:border-[#7c6fcd66] text-white text-sm px-4 py-3 rounded-lg outline-none transition-colors placeholder:text-[#333355] resize-none"
                   />
                   <ValidationError field="message" errors={state.errors} className="text-red-400 text-xs mt-1" />
