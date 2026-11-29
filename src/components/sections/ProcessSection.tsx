@@ -32,7 +32,7 @@ const tracks = [
     border: "border-blue-400/20",
     bg: "bg-blue-400/5",
     dot: "bg-blue-400",
-    tools: ["SageMaker Pipelines", "MLflow", "Feature Store", "Model Registry", "Drift Detection", "A/B Testing", "Auto-Retraining", "Data Versioning"],
+    tools: ["SageMaker Pipelines", "MLflow", "Feature Store", "Model Registry", "Drift Detection", "A/B Testing", "Auto Retraining", "Data Versioning"],
   },
   {
     label: "LLMOps",
@@ -54,7 +54,7 @@ const tracks = [
 
 const stack = [
   { category: "Cloud", items: ["AWS Bedrock", "SageMaker", "ECS", "Lambda", "S3", "CloudWatch"] },
-  { category: "Agents", items: ["Strands Agents", "LangChain", "RAG", "Multi-Agent", "Tool Use", "HITL"] },
+  { category: "Agents", items: ["Strands Agents", "LangChain", "RAG", "Multiagent", "Tool Use", "HITL"] },
   { category: "Models", items: ["Claude 3", "Llama 3", "Mistral", "CNN", "XGBoost", "Transformers"] },
   { category: "Data", items: ["Snowflake", "Airflow", "Spark", "Pandas", "DVC", "Feature Store"] },
   { category: "Infra", items: ["Terraform", "Docker", "GitHub Actions", "CDK", "FastAPI", "PostgreSQL"] },

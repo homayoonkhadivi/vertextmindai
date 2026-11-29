@@ -45,7 +45,7 @@ const stats = [
     prefix: "$",
     suffix: "M+",
     label: "In measurable value delivered",
-    detail: "Cost savings, accuracy gains, time-to-decision",
+    detail: "Cost savings, accuracy gains, time to decision",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-5 h-5">
         <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />

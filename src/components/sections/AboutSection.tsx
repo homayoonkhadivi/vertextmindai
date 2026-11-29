@@ -2,7 +2,7 @@ const credentials = [
   { label: "Kaggle Expert", detail: "Gold Medal, Medical Imaging" },
   { label: "Large Enterprise AI", detail: "Senior / Lead AI/ML Engineer" },
   { label: "10+ Years", detail: "Enterprise AI/ML delivery" },
-  { label: "AWS · Azure · GCP", detail: "Multi-cloud architecture" },
+  { label: "AWS · Azure · GCP", detail: "Multicloud architecture" },
   { label: "National Swimmer", detail: "Former Australian competitive athlete" },
   { label: "DeepLearning.AI", detail: "Mentor, 2021" },
 ];
@@ -22,12 +22,12 @@ export default function AboutSection() {
             <p className="text-[#777799] leading-relaxed mb-5">
               I&apos;m Homayoon Khadivi, a Senior AI/ML Engineer with over a decade of experience
               architecting and delivering enterprise AI systems across AWS, Azure, and GCP.
-              My work spans the full spectrum from cancer detection models and real-time video
-              inference systems to multi-agent platforms and LLM-powered document pipelines,
+              My work spans the full spectrum from cancer detection models and real time video
+              inference systems to multiagent platforms and LLM powered document pipelines,
               all built for production and recognised by executive leadership for scalability and impact.
             </p>
             <p className="text-[#777799] leading-relaxed mb-5">
-              At a large enterprise, I led end-to-end delivery of production AI platforms
+              At a large enterprise, I led end to end delivery of production AI platforms
               serving cross-functional teams across engineering, legal, compliance, and
               operations, including multimodal document intelligence pipelines, agentic RAG
               systems, and computer vision systems for industrial operations.
