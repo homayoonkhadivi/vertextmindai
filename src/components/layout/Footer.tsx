@@ -13,7 +13,7 @@ export default function Footer() {
         </div>
 
         <p className="text-[#8484a0] text-xs">
-          &copy; {new Date().getFullYear()} VertexMind AI — Homayoon Khadivi. All rights reserved.
+          &copy; {new Date().getFullYear()} VertexMind AI | Homayoon Khadivi. All rights reserved.
         </p>
 
         <div className="flex items-center gap-4">

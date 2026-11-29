@@ -18,10 +18,10 @@ export default function ContactSection() {
               Contact
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white leading-tight mb-5">
-              Let&apos;s build something that matters
+              Get in touch
             </h2>
             <p className="text-[#777799] leading-relaxed mb-8">
-              Whether you have a specific project in mind or you&apos;re still working out where AI fits in your business — reach out. The first conversation is always about understanding your problem, not pitching a solution.
+              Whether you have a project in mind, want to collaborate, or just want to connect, feel free to reach out.
             </p>
 
             <div className="space-y-4">
@@ -54,16 +54,16 @@ export default function ContactSection() {
             <BookCallButton className="mt-8 w-full sm:w-auto" />
 
             <div className="mt-10 bg-[#0d0d16] border border-[#1e1e2e] rounded-xl px-5 py-5">
-              <h3 className="text-white font-semibold text-sm mb-2">How we can work together</h3>
-              <p className="text-[#8484a0] text-xs mb-4">From a single workshop to a full production system. We meet you where you are.</p>
+              <h3 className="text-white font-semibold text-sm mb-2">Areas of expertise</h3>
+              <p className="text-[#8484a0] text-xs mb-4">Production systems I have designed and delivered end to end.</p>
               <div className="space-y-2">
                 {[
-                  "AI strategy and roadmap workshops",
-                  "Proof of concept builds",
-                  "End to end production AI systems",
-                  "MLOps and LLMOps implementation",
-                  "Team capability uplift and training",
-                  "Fractional Head of AI",
+                  "LLM agents and RAG systems",
+                  "Computer vision and medical imaging",
+                  "MLOps and LLMOps pipelines",
+                  "Predictive analytics and forecasting",
+                  "Multi-cloud AI infrastructure",
+                  "NLP and text classification",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-2 text-sm text-[#8888aa]">
                     <span className="text-[#7c6fcd] mt-0.5 shrink-0">›</span>

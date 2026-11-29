@@ -6,12 +6,12 @@ const phases = [
   {
     number: "01",
     title: "Discovery",
-    description: "We understand your problem, map your data, and find where AI moves the needle fastest.",
+    description: "Understand the problem, map the data, and find where AI moves the needle fastest.",
   },
   {
     number: "02",
     title: "Prototype",
-    description: "We build a scoped proof of concept so you see real results in weeks, not quarters.",
+    description: "Build a scoped proof of concept so stakeholders see real results in weeks, not quarters.",
   },
   {
     number: "03",
@@ -21,7 +21,7 @@ const phases = [
   {
     number: "04",
     title: "Operate",
-    description: "Monitoring, retraining, and handover. Your team owns it. No dependency on us.",
+    description: "Monitoring, retraining, and handover. The team owns it. No dependency.",
   },
 ];
 
@@ -72,13 +72,13 @@ export default function ProcessSection() {
         <div>
           <div className="text-center mb-12">
             <p className="text-[#7c6fcd] text-xs font-semibold tracking-widest uppercase mb-3">
-              How We Work
+              My Approach
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              From first conversation to production
+              From idea to production
             </h2>
             <p className="text-[#8888aa] max-w-lg mx-auto leading-relaxed">
-              A structured engagement that moves fast, de-risks early, and leaves you with systems your team can own.
+              A structured approach that moves fast, de-risks early, and delivers systems your team can own.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">

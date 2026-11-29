@@ -1,6 +1,6 @@
 const credentials = [
   { label: "Kaggle Expert", detail: "Gold Medal, Medical Imaging" },
-  { label: "Major ASX Energy Co.", detail: "Senior / Lead AI/ML Engineer" },
+  { label: "Large Enterprise AI", detail: "Senior / Lead AI/ML Engineer" },
   { label: "10+ Years", detail: "Enterprise AI/ML delivery" },
   { label: "AWS · Azure · GCP", detail: "Multi-cloud architecture" },
   { label: "National Swimmer", detail: "Former Australian competitive athlete" },
@@ -27,23 +27,18 @@ export default function AboutSection() {
               all built for production and recognised by executive leadership for scalability and impact.
             </p>
             <p className="text-[#777799] leading-relaxed mb-5">
-              At a major ASX-listed energy company, I led the end-to-end delivery of
-              production AI platforms serving engineering, legal, HSE, and subsurface teams,
-              including multimodal pipelines at 95% accuracy, agentic RAG systems, and
-              real-time inspection AI with 92% detection accuracy using zero labelled data.
-              Beyond building, I drove architectural decisions, mentored engineers, shaped
-              AI adoption strategy across the organisation, and presented directly to
-              General Managers and AI leads.
-            </p>
-            <p className="text-[#777799] leading-relaxed mb-5">
-              Before that: geospatial ML for property analytics, predictive maintenance
-              at one of the world&apos;s largest copper mines, and healthcare AI at a
-              radiology practice. Each engagement has added to a track record of AI
-              that actually ships and delivers measurable outcomes.
+              At a large enterprise, I led end-to-end delivery of production AI platforms
+              serving engineering, legal, HSE, and subsurface teams, including multimodal
+              pipelines at 95% accuracy, agentic RAG systems, and real-time inspection AI
+              with 92% detection accuracy using zero labelled data. I drove architectural
+              decisions, mentored engineers, shaped AI adoption strategy, and presented
+              directly to General Managers and AI leads.
             </p>
             <p className="text-[#777799] leading-relaxed">
-              VertexMind AI is how I bring that enterprise-grade thinking directly
-              to Australian businesses that want AI to work, not just to exist on a roadmap.
+              Before that: geospatial ML for property analytics, predictive maintenance
+              at one of the world&apos;s largest copper mines, and healthcare AI at a
+              radiology practice. Each role has added to a track record of AI that actually
+              ships and delivers measurable outcomes.
             </p>
 
             <div className="flex flex-wrap gap-3 mt-8">

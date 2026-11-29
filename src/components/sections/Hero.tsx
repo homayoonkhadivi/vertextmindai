@@ -68,20 +68,20 @@ export default function Hero() {
           <div className="text-center lg:text-left pt-10 pb-4 lg:py-12">
             <div className="inline-flex items-center gap-2 bg-[#111120] border border-[#7c6fcd33] text-[#9988dd] text-xs font-medium px-4 py-1.5 rounded-full mb-6 sm:mb-8 tracking-widest uppercase">
               <span className="w-1.5 h-1.5 rounded-full bg-[#7c6fcd] animate-pulse" />
-              AI Consulting — Australia
+              AI/ML Engineer, Australia
             </div>
 
             <h1 className="text-[2.4rem] sm:text-5xl lg:text-6xl font-extrabold leading-[1.1] tracking-tight mb-6">
-              From raw data to{" "}
-              <span className="text-[#7c6fcd]">decisions that matter</span>
+              Building AI that{" "}
+              <span className="text-[#7c6fcd]">actually ships</span>
             </h1>
 
             <p className="text-[#9a9abb] text-lg sm:text-xl max-w-xl mx-auto lg:mx-0 mb-4 leading-relaxed">
-              Most businesses know AI can help. Few know how to get there.
+              10+ years turning complex data problems into production AI systems.
             </p>
             <p className="text-[#8a8aa8] text-base max-w-xl mx-auto lg:mx-0 mb-10 leading-relaxed">
-              We bridge that gap — from strategy and proof of concept through to
-              production systems that drive measurable outcomes.
+              From cancer detection models and real-time computer vision to multi-agent
+              platforms and LLM pipelines, built for scale and recognised for impact.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 mb-10">
@@ -89,7 +89,7 @@ export default function Hero() {
                 href="#services"
                 className="bg-[#7c6fcd] hover:bg-[#6a5db8] text-white font-semibold px-7 py-3 rounded-lg transition-colors text-center"
               >
-                See Our Work
+                See My Work
               </a>
               <a
                 href="#contact"

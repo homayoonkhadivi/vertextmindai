@@ -65,7 +65,7 @@ export default function ProjectsSection() {
               Projects you can explore
             </h2>
             <p className="text-[#8888aa] max-w-lg mx-auto leading-relaxed">
-              Real models, real code. Every project below is live and open — click through to the repo or try the demo.
+              Real models, real code. Every project below is live and open. Click through to the repo or try the demo.
             </p>
           </div>
 

@@ -5,9 +5,9 @@
 export const site = {
   name: "VertexMind AI",
   url: "https://vertexmindai.com.au",
-  title: "VertexMind AI — AI Consulting Australia",
+  title: "VertexMind AI | Homayoon Khadivi",
   description:
-    "Senior AI consulting across healthcare, energy, mining, sports analytics, and digital transformation. Real deployments, measurable outcomes.",
+    "Senior AI/ML Engineer with 10+ years building production systems across healthcare, energy, mining, sports analytics, and digital transformation.",
   locale: "en_AU",
   founder: "Homayoon Khadivi",
   email: "khadivi.homi@vertexmindai.com.au",

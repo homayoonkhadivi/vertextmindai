@@ -44,7 +44,7 @@ const stats = [
     value: 50,
     prefix: "$",
     suffix: "M+",
-    label: "In measurable business value",
+    label: "In measurable value delivered",
     detail: "Cost savings, accuracy gains, time-to-decision",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-5 h-5">
